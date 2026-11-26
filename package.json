@@ -9,7 +9,8 @@
     "clean": "node -e \"for (const d of ['.homeybuild', 'node_modules']) require('fs').rmSync(d, { recursive: true, force: true })\"",
     "lint": "eslint .",
     "validate": "homey app validate",
-    "build": "tsc"
+    "build": "tsc",
+    "test": "node --test 'test/*.test.mjs'"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
